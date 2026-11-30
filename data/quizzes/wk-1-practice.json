@@ -641,27 +641,6 @@
       "suggestedRationale": "Aldosterone is the primary hormonal control of body sodium (ADH mainly controls water)."
     },
     {
-      "prompt": "Which of the following results from hypocalcemia?",
-      "options": [
-        "Low serum phosphate levels",
-        "Nausea and constipation",
-        "Skeletal muscle twitch and spasms",
-        "Weak cardiac contractions",
-        "1, 2",
-        "1, 4",
-        "2, 3",
-        "3, 4"
-      ],
-      "kind": "multiple_choice",
-      "answerKnown": false,
-      "correctIndex": null,
-      "correctLabel": null,
-      "source": "form",
-      "suggestedIndex": 7,
-      "suggestedLabel": "H. 3, 4",
-      "suggestedRationale": "Same as the earlier hypocalcemia item: muscle spasms plus weak cardiac contractions."
-    },
-    {
       "prompt": "Which system is the slowest to have an impact on acid base balance?",
       "options": [
         "Respiratory System",

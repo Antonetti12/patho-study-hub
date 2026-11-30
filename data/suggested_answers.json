@@ -145,54 +145,34 @@
       "Aldosterone is the primary hormonal control of body sodium (ADH mainly controls water)."
     ],
     "37": [
-      7,
-      "Same as the earlier hypocalcemia item: muscle spasms plus weak cardiac contractions."
-    ],
-    "38": [
       3,
       "Renal compensation is the slowest acid-base control system."
     ],
-    "39": [
+    "38": [
       0,
       "Lactic acid is buffered by bicarbonate, so serum HCO3− falls (metabolic acidosis, lower pH)."
     ],
-    "40": [
+    "39": [
       2,
       "Acidosis primarily depresses the central nervous system."
     ],
-    "41": [
+    "40": [
       3,
       "Emphysema causes CO2 retention (respiratory acidosis); kidneys compensate by retaining bicarbonate and excreting acid (lower urine pH)."
     ],
-    "42": [
+    "41": [
       1,
       "In acidosis, H+ enters cells in exchange for K+, raising serum potassium."
     ],
-    "43": [
+    "42": [
       9,
       "Ketoacids consume HCO3− and lower pH, then Kussmaul respirations drop PCO2, urine acidifies, and pH begins to recover."
     ],
-    "44": [
+    "43": [
       4,
       "ANP is released by stretched cardiac muscle and promotes sodium and water loss; it is not a renal hormone and is not triggered by low blood pressure."
     ],
-    "46": [
-      0,
-      "Endorphins released in the stress response act as natural pain blockers."
-    ],
-    "47": [
-      2,
-      "Prolonged stress vasoconstriction can ischemicize the gut and kidney, leading to stress ulcers or acute renal failure."
-    ],
-    "48": [
-      7,
-      "The stress response integrates hypothalamus, pituitary (hypophysis), sympathetic nerves, and adrenal glands."
-    ],
-    "49": [
-      3,
-      "Multiple simultaneous stressors, past experience, and poor coping all change how a stressor is perceived."
-    ],
-    "45": [
+    "44": [
       null,
       "Milk-alkali syndrome from excess milk and absorbable antacids causes hypercalcemia. (Gould test bank, Ch. 2.) The source form did not list choices, so this item is graded as a short answer.",
       "Hypercalcemia",
@@ -206,6 +186,22 @@
           "raised calcium"
         ]
       }
+    ],
+    "45": [
+      0,
+      "Endorphins released in the stress response act as natural pain blockers."
+    ],
+    "46": [
+      2,
+      "Prolonged stress vasoconstriction can ischemicize the gut and kidney, leading to stress ulcers or acute renal failure."
+    ],
+    "47": [
+      7,
+      "The stress response integrates hypothalamus, pituitary (hypophysis), sympathetic nerves, and adrenal glands."
+    ],
+    "48": [
+      3,
+      "Multiple simultaneous stressors, past experience, and poor coping all change how a stressor is perceived."
     ]
   },
   "wk-2-practice": {
@@ -216,6 +212,26 @@
     "1": [
       2,
       "Inflammation is a nonspecific response to any tissue injury."
+    ],
+    "2": [
+      null,
+      "Classic examples of inflammatory chemical mediators include histamine and prostaglandins; leukotrienes, bradykinin, cytokines, and complement are also mediators. (Gould test bank, Ch. 5.) The source form asked students to write them out.",
+      "Histamine and prostaglandins (also leukotrienes, bradykinin, cytokines, complement, and related mediators)",
+      {
+        "keywords": [
+          "histamine",
+          "prostaglandin",
+          "leukotriene",
+          "bradykinin",
+          "cytokine",
+          "interleukin",
+          "complement",
+          "serotonin",
+          "thromboxane",
+          "chemokine",
+          "platelet-activating"
+        ]
+      }
     ],
     "3": [
       0,
@@ -378,216 +394,188 @@
       "A broad-spectrum bactericidal drug kills many gram-positive and gram-negative bacteria."
     ],
     "43": [
-      3,
-      "Same distinction as earlier: bacteremia is presence of microbes in blood, not uncontrolled sepsis."
-    ],
-    "44": [
-      2,
-      "Local infection signs are pain, erythema, and swelling."
-    ],
-    "45": [
       1,
       "Antibacterials can wipe out normal flora and allow a secondary (often opportunistic) infection."
     ],
-    "46": [
+    "44": [
       2,
       "Viruses do not undergo mitosis, so blocking mitosis is not an antiviral mechanism."
     ],
-    "47": [
+    "45": [
       1,
       "Influenza necroses respiratory mucosa, opening the way for secondary bacterial infection."
     ],
-    "48": [
+    "46": [
       2,
       "Leukocytosis commonly indicates a bacterial infection."
     ],
-    "49": [
+    "47": [
       1,
       "Viral infections more often cause leukopenia than bacterial infections do."
     ],
-    "50": [
+    "48": [
       1,
       "Necrotic respiratory mucosa after influenza commonly leads to secondary infection."
     ],
-    "51": [
+    "49": [
       2,
       "Prions are infectious proteins, not organisms that grow on culture media."
     ],
-    "52": [
+    "50": [
       0,
       "Opportunism depends mainly on host defenses; toxins, invasiveness, and mutation more directly define virulence."
     ],
-    "53": [
+    "51": [
       0,
       "Antiseptics are for living tissue; disinfectants are for inanimate surfaces."
     ],
-    "54": [
+    "52": [
       0,
       "Neutrophils are phagocytes."
     ],
-    "55": [
+    "53": [
       2,
       "Humoral immunity is mediated by B lymphocytes and their antibodies."
     ],
-    "56": [
+    "54": [
       0,
       "A secondary (anamnestic) response is faster and produces higher antibody titers."
     ],
-    "57": [
+    "55": [
       1,
       "Vaccination is active artificial immunity."
     ],
-    "58": [
+    "56": [
       1,
       "Macrophages process and present antigen as the usual first step in the adaptive response."
     ],
-    "59": [
+    "57": [
       2,
       "IgE on mast cells plus allergen is type I hypersensitivity."
     ],
-    "60": [
+    "58": [
       2,
       "Memory cells recognize re-exposure and quickly restart a strong immune response."
     ],
-    "61": [
+    "59": [
       3,
       "Contact dermatitis is a type IV (delayed, cell-mediated) reaction in the exposed skin."
     ],
-    "62": [
+    "60": [
       0,
       "Anaphylaxis is a severe systemic type I allergic reaction."
     ],
-    "63": [
+    "61": [
       2,
       "Western blot is the classic confirmatory test after a positive HIV ELISA."
     ],
-    "64": [
+    "62": [
       3,
       "SLE involves immune-complex deposits of antinuclear antibodies."
     ],
-    "65": [
+    "63": [
       0,
       "HIV primarily infects CD4 helper T lymphocytes."
     ],
-    "66": [
+    "64": [
       3,
       "HIV-positive means virus and antibodies are in the blood; it is not the same as a diagnosis of AIDS."
     ],
-    "67": [
+    "65": [
       4,
       "TB and Pneumocystis pneumonia are the classic serious opportunistic infections in AIDS."
     ],
-    "68": [
+    "66": [
       3,
       "Host-versus-graft disease is rejection of the transplant by the recipient’s immune system (the reverse of GVHD)."
     ],
-    "69": [
+    "67": [
       6,
       "HIV is an RNA virus that mutates often and is inactivated by heat and many disinfectants; the latent period is long, not extremely short."
     ],
-    "70": [
+    "68": [
       0,
       "Cytokines activate and expand B and T lymphocytes."
     ],
-    "71": [
+    "69": [
       2,
       "HIV antibodies mean the virus is present and the person can transmit it; they do not clear the infection."
     ],
-    "72": [
+    "70": [
       2,
       "Standard patho texts list Pneumocystis pneumonia as the most common cause of death in AIDS."
     ],
-    "73": [
+    "71": [
       0,
       "A cytokine storm is classically associated with acute respiratory distress syndrome."
     ],
-    "74": [
+    "72": [
       0,
       "The epidermis has no blood vessels or nerves."
     ],
-    "75": [
+    "73": [
       1,
       "Type I reactions to ingested allergens commonly produce urticaria (hives)."
     ],
-    "76": [
+    "74": [
       2,
       "Psoriasis shows rapid keratinocyte turnover and shedding of silvery scale."
     ],
-    "77": [
+    "75": [
       1,
       "Scratching pruritic lesions lets resident flora enter and cause secondary infection."
     ],
-    "78": [
+    "76": [
       0,
       "Furuncles (boils) are usually caused by Staphylococcus aureus."
     ],
-    "79": [
+    "77": [
       3,
       "Recurrent herpes simplex is often heralded by mild tingling along the nerve or on the lips."
     ],
-    "80": [
+    "78": [
       1,
       "Antivirals shorten the acute phase and reduce viral shedding; they do not eradicate the virus."
     ],
-    "81": [
+    "79": [
       3,
       "Necrotizing fasciitis spreads rapidly with extensive necrosis and can cause toxic shock."
     ],
-    "82": [
+    "80": [
       0,
       "Tinea infections are caused by dermatophyte fungi."
     ],
-    "83": [
+    "81": [
       3,
       "Pediculosis is confirmed by finding nits attached at the base of hair shafts."
     ],
-    "84": [
+    "82": [
       1,
       "Melanoma is not a non-pruritic purplish macule (that description fits Kaposi sarcoma better)."
     ],
-    "85": [
+    "83": [
       2,
       "Kaposi sarcoma incidence rose with the number of immunosuppressed patients (especially AIDS)."
     ],
-    "86": [
+    "84": [
       2,
       "The distribution and shape of the rash often identify the contact allergen."
     ],
-    "87": [
+    "85": [
       2,
       "Scleroderma deposits collagen in small vessels of the skin and sometimes internal organs."
     ],
-    "88": [
+    "86": [
       1,
       "Impetigo starts as small vesicles that rupture into honey-colored crusts."
     ],
-    "89": [
+    "87": [
       0,
       "Dupuytren contracture is palmar fascia thickening that pulls the fingers into flexion."
     ],
-    "90": [
+    "88": [
       0,
       "Delayed diagnosis is a major reason necrotizing fasciitis has a high mortality."
-    ],
-    "2": [
-      null,
-      "Classic examples of inflammatory chemical mediators include histamine and prostaglandins; leukotrienes, bradykinin, cytokines, and complement are also mediators. (Gould test bank, Ch. 5.) The source form asked students to write them out.",
-      "Histamine and prostaglandins (also leukotrienes, bradykinin, cytokines, complement, and related mediators)",
-      {
-        "keywords": [
-          "histamine",
-          "prostaglandin",
-          "leukotriene",
-          "bradykinin",
-          "cytokine",
-          "interleukin",
-          "complement",
-          "serotonin",
-          "thromboxane",
-          "chemokine",
-          "platelet-activating"
-        ]
-      }
     ]
   },
   "exam-1": {
@@ -1931,234 +1919,226 @@
       "Kidneys and most of the pancreas are retroperitoneal, but the stomach is intraperitoneal, so the combined statement is false."
     ],
     "2": [
-      1,
-      "Same item as the previous two: the stomach is not retroperitoneal, so the statement is false."
-    ],
-    "3": [
-      1,
-      "Same item as the previous two: the stomach is not retroperitoneal, so the statement is false."
-    ],
-    "4": [
       0,
       "Parietal cells secrete hydrochloric acid and intrinsic factor."
     ],
-    "5": [
+    "3": [
       1,
       "Secretin stimulates a bicarbonate-rich pancreatic secretion that buffers acidic chyme in the duodenum."
     ],
-    "6": [
+    "4": [
       1,
       "In the liver, oxygenated hepatic-artery blood mixes with nutrient-rich portal venous blood to supply hepatocytes."
     ],
-    "7": [
+    "5": [
       1,
       "Parasympathetic (vagus) stimulation increases peristalsis and digestive secretions; sympathetic stimulation inhibits them."
     ],
-    "8": [
+    "6": [
       0,
       "Pancreatic exocrine juice is rich in bicarbonate; digestive enzymes are secreted in inactive form, and insulin is endocrine."
     ],
-    "9": [
+    "7": [
       1,
       "The enterogastric reflex lets intestinal filling slow gastric emptying and gastric activity."
     ],
-    "10": [
+    "8": [
       2,
       "Gluconeogenesis is formation of glucose from noncarbohydrate precursors such as protein and fat."
     ],
-    "11": [
+    "9": [
       0,
       "Early vomiting loses gastric acid and tends to cause metabolic alkalosis."
     ],
-    "12": [
+    "10": [
       2,
       "Prolonged severe vomiting causes hypovolemia and lactic acid production, which can shift the picture to metabolic acidosis."
     ],
-    "13": [
+    "11": [
       2,
       "The defecation reflex is coordinated through the sacral spinal cord (and requires relaxation of the external sphincter to void)."
     ],
-    "14": [
+    "12": [
       2,
       "Esophageal atresia is a blind-ending esophagus, so fluid and food cannot enter the stomach."
     ],
-    "15": [
+    "13": [
       1,
       "Cleft palate occurs when the palatine processes fail to fuse in the first trimester."
     ],
-    "16": [
+    "14": [
       3,
       "Oral candidiasis is an opportunistic fungal (yeast) infection; the white plaques can usually be scraped off."
     ],
-    "17": [
+    "15": [
       2,
       "Herpes simplex persists in a latent form in sensory nerve ganglia and can reactivate."
     ],
-    "18": [
+    "16": [
       1,
       "Periodontitis is bacterial destruction involving the teeth and supporting alveolar bone, deeper than simple gingivitis."
     ],
-    "19": [
+    "17": [
       1,
       "Viral infection of the parotid gland is mumps."
     ],
-    "20": [
+    "18": [
       3,
       "Intussusception is telescoping of one bowel segment into another; volvulus is twisting."
     ],
-    "21": [
+    "19": [
       0,
       "A tumor at the head of the pancreas can obstruct bile or pancreatic flow early, so it may be found sooner."
     ],
-    "22": [
+    "20": [
       1,
       "Most gastric cancers are adenocarcinomas of the mucous glands and are often found late."
     ],
-    "23": [
+    "21": [
       0,
       "GERD is periodic reflux of gastric contents into the esophagus."
     ],
-    "24": [
+    "22": [
       2,
       "Inflammatory bowel disease has a strong genetic and immune-mediated component; a single dietary or toxic cause is not established."
     ],
-    "25": [
+    "23": [
       3,
       "The two major causes of acute pancreatitis are gallstones and alcohol abuse."
     ],
-    "26": [
+    "24": [
       1,
       "The initial fatty-liver stage of alcoholic liver disease can be reversed with abstinence; cirrhosis cannot."
     ],
-    "27": [
+    "25": [
       2,
       "In cirrhosis both conjugated and unconjugated bilirubin typically rise because uptake, conjugation, and excretion are impaired."
     ],
-    "28": [
+    "26": [
       2,
       "Hepatitis B is often asymptomatic, which makes it hard to identify and prevent spread; a vaccine is available."
     ],
-    "29": [
+    "27": [
       5,
       "Jaundice commonly occurs with hepatocellular carcinoma. Hepatitis usually has a preicteric prodrome and is not always jaundiced, so “first manifestation” and “always jaundiced” are not reliable."
     ],
-    "30": [
+    "28": [
       0,
       "Post-hepatic (obstructive) jaundice causes pale stools, dark urine, and pruritus from accumulated bile salts."
     ],
-    "31": [
+    "29": [
       2,
       "Esophageal varices reflect portal hypertension from chronic liver disease, not ordinary icteric viral hepatitis."
     ],
-    "32": [
+    "30": [
       2,
       "Cholangitis is inflammation, usually infection, of the bile ducts."
     ],
-    "33": [
+    "31": [
       0,
       "Late dumping, about 2–3 hours after a meal, causes hypoglycemia from a rapid insulin response to a carbohydrate load."
     ],
-    "34": [
+    "32": [
       3,
       "Smoked or nitrate-preserved foods and genetic factors predispose to gastric cancer; NSAIDs/ASA are ulcer risk factors, not typical gastric-carcinoma risks."
     ],
-    "35": [
+    "33": [
       2,
       "Hematemesis in peptic ulcer disease usually means a vessel has been eroded; perforation presents as an acute abdomen."
     ],
-    "36": [
+    "34": [
       2,
       "Peptic ulcers occur most often in the proximal duodenum."
     ],
-    "37": [
+    "35": [
       2,
       "Pigment (bile-pigment) stones are associated with hemolysis and alcoholic cirrhosis; cholesterol stones track more with obesity and estrogen."
     ],
-    "38": [
+    "36": [
       2,
       "In PID, infection can travel through the open fallopian tubes directly into the peritoneal cavity."
     ],
-    "39": [
+    "37": [
       0,
       "Bile leaking from a perforated gallbladder causes chemical peritonitis, which is often followed by bacterial peritoneal infection."
     ],
-    "40": [
+    "38": [
       0,
       "Obstruction causes ongoing vomiting and a third-space fluid shift into the bowel, producing hypovolemic shock."
     ],
-    "41": [
+    "39": [
       3,
       "Hirschsprung disease is congenital absence of parasympathetic ganglion cells in a segment of colon, so motility fails."
     ],
-    "42": [
+    "40": [
       2,
       "Paralytic ileus produces decreased or absent bowel sounds and severe, relatively steady pain, not hyperactive sounds or colicky waves."
     ],
-    "43": [
+    "41": [
       2,
       "Colon cancer usually metastasizes first to the liver via portal venous drainage."
     ],
-    "44": [
+    "42": [
       1,
       "Before frank rupture, bacteria can seep through a necrotic appendiceal wall and cause localized peritonitis, which the omentum may then help contain."
     ],
-    "45": [
+    "43": [
       3,
       "Localized RLQ tenderness comes from inflammation of the adjacent parietal peritoneum once the process reaches the surface."
     ],
-    "46": [
+    "44": [
       3,
       "The exact cause of IBD is unknown (idiopathic); genetic and immune factors are implicated but are not a single proven cause."
     ],
-    "47": [
+    "45": [
       2,
       "Iron-deficiency anemia in ulcerative colitis is mainly from chronic blood loss in the stool."
     ],
-    "48": [
+    "46": [
       3,
       "In Crohn disease, recurrent inflammation, necrosis, and fibrosis can create a fistula between loops of bowel or to other organs."
     ],
-    "49": [
+    "47": [
       1,
       "Frequent liquid stools with mucus and frank blood are typical of ulcerative colitis; Crohn stools are often less frankly bloody."
     ],
-    "50": [
+    "48": [
       3,
       "Crohn disease causes skip lesions: inflamed segments, often in the ileum, alternating with fibrotic or normal bowel."
     ],
-    "51": [
+    "49": [
       2,
       "Steatorrhea is bulky, fatty, foul-smelling stool from fat malabsorption."
     ],
-    "52": [
+    "50": [
       0,
       "Activated pancreatic enzymes inflame the peritoneum and increase vascular permeability, so fluid is lost and shock can develop."
     ],
-    "53": [
+    "51": [
       3,
       "Acute pancreatitis is autodigestion of pancreatic and surrounding tissue by prematurely activated pancreatic enzymes."
     ],
-    "54": [
+    "52": [
       2,
       "Primary hepatocellular carcinoma is strongly associated with chronic liver injury and long-term exposure to hepatotoxins (and with chronic hepatitis/cirrhosis, which is not listed cleanly here)."
     ],
-    "55": [
+    "53": [
       0,
       "Ascites in cirrhosis comes from portal hypertension, low plasma albumin (low oncotic pressure), and secondary hyperaldosteronism."
     ],
-    "56": [
+    "54": [
       3,
       "Bleeding tendency in cirrhosis is largely from impaired hepatic synthesis of clotting factors, including those that require vitamin K."
     ],
-    "57": [
+    "55": [
       0,
       "Esophageal varices form because portal hypertension raises hydrostatic pressure in portosystemic collateral veins."
     ],
-    "58": [
+    "56": [
       3,
       "Third-stage alcoholic hepatitis is indicated by decreased production of blood clotting factors. A small, firm, nodular liver with portal hypertension reflects cirrhosis rather than this stage. (Gould test bank, Ch. 17; course review guide.)"
     ],
-    "59": [
+    "57": [
       2,
       "Hepatic encephalopathy is driven by elevated serum ammonia; GI bleeding adds a large protein load and can precipitate it."
     ]

@@ -768,40 +768,6 @@
       "suggestedRationale": "A broad-spectrum bactericidal drug kills many gram-positive and gram-negative bacteria."
     },
     {
-      "prompt": "What does “bacteremia” refer to?",
-      "options": [
-        "Numerous pathogens circulating and reproducing in the blood",
-        "Uncontrolled sepsis throughout the body",
-        "Multiple infections, primary and secondary, established in the body",
-        "Microbes present in the blood"
-      ],
-      "kind": "multiple_choice",
-      "answerKnown": false,
-      "correctIndex": null,
-      "correctLabel": null,
-      "source": "form",
-      "suggestedIndex": 3,
-      "suggestedLabel": "D. Microbes present in the blood",
-      "suggestedRationale": "Same distinction as earlier: bacteremia is presence of microbes in blood, not uncontrolled sepsis."
-    },
-    {
-      "prompt": "Which of the following is a local sign of infection?",
-      "options": [
-        "Fever and leukocytosis",
-        "Headache and anorexia",
-        "Pain, erythema, and swelling",
-        "Nausea, weight loss, and fatigue"
-      ],
-      "kind": "multiple_choice",
-      "answerKnown": false,
-      "correctIndex": null,
-      "correctLabel": null,
-      "source": "form",
-      "suggestedIndex": 2,
-      "suggestedLabel": "C. Pain, erythema, and swelling",
-      "suggestedRationale": "Local infection signs are pain, erythema, and swelling."
-    },
-    {
       "prompt": "Secondary infection may occur with administration of antibacterial drugs because the",
       "options": [
         "patient is allergic to the drug.",

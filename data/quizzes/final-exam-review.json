@@ -1,7 +1,7 @@
 {
   "id": "final-exam-review",
   "title": "Final Exam Review",
-  "blurb": "The 50-question final review packet, scored with its official answer key.",
+  "blurb": "The official final review packet, scored with its answer key. Repeated questions were removed so each unique item appears once.",
   "questions": [
     {
       "prompt": "What is the basic guidelines provided by the CDC to prevent the spread of infection?",
@@ -200,20 +200,6 @@
       "source": "review_doc"
     },
     {
-      "prompt": "A common ascending infection or inflammation of the kidney is called?",
-      "options": [
-        "Pyelonephritis",
-        "Nephrolithiasis",
-        "Cystitis",
-        "Glomerulonephritis"
-      ],
-      "kind": "multiple_choice",
-      "answerKnown": true,
-      "correctIndex": 0,
-      "correctLabel": "Pyelonephritis",
-      "source": "review_doc"
-    },
-    {
       "prompt": "The semicircular canals of the inner ear are responsible for:",
       "options": [
         "Balance and equilibrium",
@@ -270,20 +256,6 @@
       "source": "review_doc"
     },
     {
-      "prompt": "A common ascending infection or inflammation of the kidney is called?",
-      "options": [
-        "Pyelonephritis",
-        "Glomerulonephritis",
-        "Urethritis",
-        "Hydronephrosis"
-      ],
-      "kind": "multiple_choice",
-      "answerKnown": true,
-      "correctIndex": 0,
-      "correctLabel": "Pyelonephritis",
-      "source": "review_doc"
-    },
-    {
       "prompt": "A patient presents with moon face and buffalo hump and is glucose intolerant. What will they likely be diagnosed with?",
       "options": [
         "Addison’s disease",
@@ -337,20 +309,6 @@
       "answerKnown": true,
       "correctIndex": 1,
       "correctLabel": "The urethra is short, wide, and adjacent to areas with resident flora",
-      "source": "review_doc"
-    },
-    {
-      "prompt": "A common ascending infection or inflammation of the kidney is called?",
-      "options": [
-        "Glomerulonephritis",
-        "Pyelonephritis",
-        "Cystitis",
-        "Hydronephrosis"
-      ],
-      "kind": "multiple_choice",
-      "answerKnown": true,
-      "correctIndex": 1,
-      "correctLabel": "Pyelonephritis",
       "source": "review_doc"
     },
     {

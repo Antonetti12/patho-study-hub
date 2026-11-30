@@ -36,36 +36,6 @@
       "suggestedRationale": "Kidneys and most of the pancreas are retroperitoneal, but the stomach is intraperitoneal, so the combined statement is false."
     },
     {
-      "prompt": "True of False: The stomach, kidneys, and pancreas are considered retroperitoneal organs",
-      "options": [
-        "True",
-        "False"
-      ],
-      "kind": "multiple_choice",
-      "answerKnown": false,
-      "correctIndex": null,
-      "correctLabel": null,
-      "source": "form",
-      "suggestedIndex": 1,
-      "suggestedLabel": "B. False",
-      "suggestedRationale": "Same item as the previous two: the stomach is not retroperitoneal, so the statement is false."
-    },
-    {
-      "prompt": "True of False: The stomach, kidneys, and pancreas are considered retroperitoneal organs",
-      "options": [
-        "True",
-        "False"
-      ],
-      "kind": "multiple_choice",
-      "answerKnown": false,
-      "correctIndex": null,
-      "correctLabel": null,
-      "source": "form",
-      "suggestedIndex": 1,
-      "suggestedLabel": "B. False",
-      "suggestedRationale": "Same item as the previous two: the stomach is not retroperitoneal, so the statement is false."
-    },
-    {
       "prompt": "Which of the following cells in the gastric mucosa produce intrinsic factor and hydrochloric acid?",
       "options": [
         "Parietal cells",

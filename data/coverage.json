@@ -4,19 +4,19 @@
       "id": "wk-1-practice",
       "title": "Week 1 Practice Test",
       "source": "",
-      "questions": 50,
+      "questions": 49,
       "with_key": 0,
       "suggested": 48,
-      "practice_only": 2
+      "practice_only": 1
     },
     {
       "id": "wk-2-practice",
       "title": "Week 2 Practice Test",
       "source": "",
-      "questions": 91,
+      "questions": 89,
       "with_key": 0,
-      "suggested": 90,
-      "practice_only": 1
+      "suggested": 89,
+      "practice_only": 0
     },
     {
       "id": "exam-1",
@@ -38,7 +38,7 @@
     },
     {
       "id": "chapters-4-9-15-practice",
-      "title": "Practice Test \u00b7 Chapters 4, 9 & 15",
+      "title": "Practice Test · Chapters 4, 9 & 15",
       "source": "",
       "questions": 50,
       "with_key": 0,
@@ -74,11 +74,11 @@
     },
     {
       "id": "chapter-17-practice",
-      "title": "Chapter 17 Practice Test",
+      "title": "Chapter 17: Digestive System Disorders — Practice Test",
       "source": "",
-      "questions": 60,
+      "questions": 58,
       "with_key": 0,
-      "suggested": 60,
+      "suggested": 58,
       "practice_only": 0
     },
     {
@@ -103,8 +103,8 @@
       "id": "final-exam-review",
       "title": "Final Exam Review",
       "source": "",
-      "questions": 50,
-      "with_key": 50,
+      "questions": 47,
+      "with_key": 47,
       "suggested": 0,
       "practice_only": 0
     },
