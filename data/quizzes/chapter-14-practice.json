@@ -1,7 +1,7 @@
 {
   "id": "chapter-14-practice",
-  "title": "Chapter 14 Practice Test",
-  "blurb": "Neuro / in-class practice for chapter 14.",
+  "title": "Chapter 14: Nervous System Disorders — Practice Test",
+  "blurb": "Neuro / in-class practice for Chapter 14: Nervous System Disorders.",
   "questions": [
     {
       "prompt": "Which of the following is a TRUE statement about transient ischemic attacks (TIAs)?",
@@ -648,14 +648,18 @@
         "Kernig sign",
         "a delayed age of onset"
       ],
-      "kind": "multiple_choice",
+      "kind": "multiple_select",
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
-      "suggestedIndex": 0,
-      "suggestedLabel": "A. a stiff neck",
-      "suggestedRationale": "Stiff neck is a classic SAH sign; Kernig sign can also occur, but the form offered no combined choice."
+      "suggestedIndex": null,
+      "suggestedLabel": "A and C",
+      "suggestedRationale": "Subarachnoid hemorrhage classically causes meningeal irritation: a stiff neck and a positive Kernig sign. Muscle flaccidity and a delayed age of onset are not characteristic manifestations. (Gould 8th ed. / course materials, Ch. 14.)",
+      "suggestedIndices": [
+        0,
+        2
+      ]
     },
     {
       "prompt": "Which of the following statements about berry aneurysms in the brain is NOT true?",

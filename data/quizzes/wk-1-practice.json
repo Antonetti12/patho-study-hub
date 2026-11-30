@@ -798,7 +798,19 @@
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
-      "source": "form"
+      "source": "form",
+      "suggestedRationale": "Milk-alkali syndrome from excess milk and absorbable antacids causes hypercalcemia. (Gould test bank, Ch. 2.) The source form did not list choices, so this item is graded as a short answer.",
+      "suggestedIndex": null,
+      "suggestedIndices": null,
+      "suggestedLabel": "Hypercalcemia",
+      "acceptedKeywords": [
+        "hypercalcemia",
+        "hypercalcaemia",
+        "high calcium",
+        "elevated calcium",
+        "increased calcium",
+        "raised calcium"
+      ]
     },
     {
       "prompt": "During the stress response, endorphins act as",

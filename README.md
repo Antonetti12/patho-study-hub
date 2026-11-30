@@ -20,6 +20,6 @@ The study-guide PDF is about 53 MB (under GitHub’s 100 MB per-file limit). The
 
 Edit `js/config.js` and set `ownerName` (and optionally `title`).
 
-Official answer keys (from the final-review packets, plus a few conservatively matched form items) are scored automatically. Suggested answers on other practice items stay hidden until you open them and are not scored.
+Official answer keys (from the final-review packets, plus a few conservatively matched form items) and verified answers on the other practice items are both scored automatically. Verified answers were checked against Gould 8th ed., the course decks, and the test bank; they are not the instructor’s key.
 
 This site does not link to the original course Google Site or to the original Google Docs / Slides / Forms URLs. Course files are stored under `files/`.

@@ -1,7 +1,7 @@
 {
   "id": "chapters-4-9-15-practice",
   "title": "Practice Test · Chapters 4, 9 & 15",
-  "blurb": "Combined practice for chapters 4, 9, and 15.",
+  "blurb": "Combined practice for Chapter 4: Pain; Chapter 9: Musculoskeletal System Disorders; and Chapter 15: Disorders of the Eyes, Ears, and Other Sensory Organs.",
   "questions": [
     {
       "prompt": "What do the extrinsic muscles of the eye control?",
@@ -388,14 +388,18 @@
         "is the tissue that lays down new cartilage.",
         "is made up of new bone."
       ],
-      "kind": "multiple_choice",
+      "kind": "multiple_select",
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
-      "suggestedIndex": 1,
-      "suggestedLabel": "B. serves as a splint across the fracture site",
-      "suggestedRationale": "The fibrocartilaginous (procallus) callus acts as a splint and cannot bear weight; the form listed no combined option."
+      "suggestedIndex": null,
+      "suggestedLabel": "A and B",
+      "suggestedRationale": "The fibrocartilaginous (procallus) callus serves as a splint across the fracture site and cannot bear weight. New cartilage or new bone describes later bony callus, not the procallus. (Gould test bank, Ch. 9, plus the form’s “cannot bear weight” wording and select-all prompt.)",
+      "suggestedIndices": [
+        0,
+        1
+      ]
     },
     {
       "prompt": "The inflammation surrounding a fracture site during the first few days may complicate healing by causing",
@@ -422,14 +426,19 @@
         "long-term intake of glucocorticoids.",
         "calcium deficit."
       ],
-      "kind": "multiple_choice",
+      "kind": "multiple_select",
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
-      "suggestedIndex": 1,
-      "suggestedLabel": "B. a sedentary lifestyle.",
-      "suggestedRationale": "A sedentary lifestyle, long-term glucocorticoids, and calcium deficit predispose to osteoporosis; weight-bearing activity is protective. No combined choice was listed."
+      "suggestedIndex": null,
+      "suggestedLabel": "B, C, and D",
+      "suggestedRationale": "A sedentary lifestyle, long-term glucocorticoids, and a calcium deficit predispose to osteoporosis; weight-bearing activity is protective. (Gould test bank, Ch. 9, asked in the EXCEPT form.)",
+      "suggestedIndices": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "prompt": "Which of the following statements does NOT apply to osteoporosis?",
@@ -457,14 +466,18 @@
         "Skeletal muscle atrophy can be seen in the legs of a toddler.",
         "It cannot be detected in any carriers."
       ],
-      "kind": "multiple_choice",
+      "kind": "multiple_select",
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
-      "suggestedIndex": 0,
-      "suggestedLabel": "A. Is a X-Linked recessive genetic disease",
-      "suggestedRationale": "Duchenne dystrophy is X-linked recessive and shows Gower/stair difficulty at ages 2–3; it is not limited to the legs, and calves are pseudohypertrophic. The form had no combined key."
+      "suggestedIndex": null,
+      "suggestedLabel": "A and B",
+      "suggestedRationale": "Duchenne muscular dystrophy is an X-linked recessive disease and typically shows difficulty climbing stairs or standing (Gower sign) at 2 to 3 years of age. It is not limited to the legs and pelvis, calves show pseudohypertrophy rather than simple atrophy, and carriers can be detected. (Gould test bank, Ch. 9.)",
+      "suggestedIndices": [
+        0,
+        1
+      ]
     },
     {
       "prompt": "Osteo Sarcoma presents with:",
@@ -526,14 +539,18 @@
         "Progressive degeneration in selected joints",
         "Systemic inflammatory disorder due to an autoimmune reaction"
       ],
-      "kind": "multiple_choice",
+      "kind": "multiple_select",
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
-      "suggestedIndex": 1,
-      "suggestedLabel": "B. Bilateral small joints, symmetrical progression to other joints",
-      "suggestedRationale": "RA typically starts in bilateral, symmetric small joints and is a systemic autoimmune disease; the form offered no combined choice."
+      "suggestedIndex": null,
+      "suggestedLabel": "B and E",
+      "suggestedRationale": "RA typically starts in bilateral, symmetric small joints and is a systemic autoimmune inflammatory disorder. The other patterns describe osteoarthritis or isolated degenerative change. (Gould test bank, Ch. 9, and course review guide.)",
+      "suggestedIndices": [
+        1,
+        4
+      ]
     },
     {
       "prompt": "Ankylosis and deformity develop in rheumatoid arthritis because",

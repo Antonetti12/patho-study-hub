@@ -191,6 +191,21 @@
     "49": [
       3,
       "Multiple simultaneous stressors, past experience, and poor coping all change how a stressor is perceived."
+    ],
+    "45": [
+      null,
+      "Milk-alkali syndrome from excess milk and absorbable antacids causes hypercalcemia. (Gould test bank, Ch. 2.) The source form did not list choices, so this item is graded as a short answer.",
+      "Hypercalcemia",
+      {
+        "keywords": [
+          "hypercalcemia",
+          "hypercalcaemia",
+          "high calcium",
+          "elevated calcium",
+          "increased calcium",
+          "raised calcium"
+        ]
+      }
     ]
   },
   "wk-2-practice": {
@@ -553,6 +568,26 @@
     "90": [
       0,
       "Delayed diagnosis is a major reason necrotizing fasciitis has a high mortality."
+    ],
+    "2": [
+      null,
+      "Classic examples of inflammatory chemical mediators include histamine and prostaglandins; leukotrienes, bradykinin, cytokines, and complement are also mediators. (Gould test bank, Ch. 5.) The source form asked students to write them out.",
+      "Histamine and prostaglandins (also leukotrienes, bradykinin, cytokines, complement, and related mediators)",
+      {
+        "keywords": [
+          "histamine",
+          "prostaglandin",
+          "leukotriene",
+          "bradykinin",
+          "cytokine",
+          "interleukin",
+          "complement",
+          "serotonin",
+          "thromboxane",
+          "chemokine",
+          "platelet-activating"
+        ]
+      }
     ]
   },
   "exam-1": {
@@ -903,8 +938,12 @@
       "Best match: sudden focal deficits that clear without infarction (modern definitions usually limit TIA duration to under an hour, so the wording is slightly off)."
     ],
     "37": [
-      0,
-      "Stiff neck is a classic SAH sign; Kernig sign can also occur, but the form offered no combined choice."
+      [
+        0,
+        2
+      ],
+      "Subarachnoid hemorrhage classically causes meningeal irritation: a stiff neck and a positive Kernig sign. Muscle flaccidity and a delayed age of onset are not characteristic manifestations. (Gould 8th ed. / course materials, Ch. 14.)",
+      "A and C"
     ],
     "38": [
       2,
@@ -1141,24 +1180,37 @@
       "The fracture hematoma is the framework into which granulation tissue grows."
     ],
     "22": [
-      1,
-      "The fibrocartilaginous (procallus) callus acts as a splint and cannot bear weight; the form listed no combined option."
+      [
+        0,
+        1
+      ],
+      "The fibrocartilaginous (procallus) callus serves as a splint across the fracture site and cannot bear weight. New cartilage or new bone describes later bony callus, not the procallus. (Gould test bank, Ch. 9, plus the form’s “cannot bear weight” wording and select-all prompt.)",
+      "A and B"
     ],
     "23": [
       1,
       "Marked inflammation around a fracture can compromise blood flow and cause ischemia or necrosis."
     ],
     "24": [
-      1,
-      "A sedentary lifestyle, long-term glucocorticoids, and calcium deficit predispose to osteoporosis; weight-bearing activity is protective. No combined choice was listed."
+      [
+        1,
+        2,
+        3
+      ],
+      "A sedentary lifestyle, long-term glucocorticoids, and a calcium deficit predispose to osteoporosis; weight-bearing activity is protective. (Gould test bank, Ch. 9, asked in the EXCEPT form.)",
+      "B, C, and D"
     ],
     "25": [
       2,
       "Osteoporosis can be secondary, so it is not always a primary disorder."
     ],
     "26": [
-      0,
-      "Duchenne dystrophy is X-linked recessive and shows Gower/stair difficulty at ages 2–3; it is not limited to the legs, and calves are pseudohypertrophic. The form had no combined key."
+      [
+        0,
+        1
+      ],
+      "Duchenne muscular dystrophy is an X-linked recessive disease and typically shows difficulty climbing stairs or standing (Gower sign) at 2 to 3 years of age. It is not limited to the legs and pelvis, calves show pseudohypertrophy rather than simple atrophy, and carriers can be detected. (Gould test bank, Ch. 9.)",
+      "A and B"
     ],
     "27": [
       3,
@@ -1173,8 +1225,12 @@
       "OA limits motion because articular cartilage in large weight-bearing joints degenerates."
     ],
     "30": [
-      1,
-      "RA typically starts in bilateral, symmetric small joints and is a systemic autoimmune disease; the form offered no combined choice."
+      [
+        1,
+        4
+      ],
+      "RA typically starts in bilateral, symmetric small joints and is a systemic autoimmune inflammatory disorder. The other patterns describe osteoarthritis or isolated degenerative change. (Gould test bank, Ch. 9, and course review guide.)",
+      "B and E"
     ],
     "31": [
       1,
@@ -1323,8 +1379,12 @@
       "Rust-colored sputum is classically associated with Streptococcus pneumoniae (pneumococcal) pneumonia."
     ],
     "17": [
-      null,
-      "A, B, and C are true of TB (reactivation when resistance falls, caseous tubercles, acid-fast bacillus not limited to the lungs). D overstates the role of HIV; TB is not only an opportunistic HIV infection.",
+      [
+        0,
+        1,
+        2
+      ],
+      "A, B, and C are true of TB (reactivation when resistance falls, caseous tubercles, and an acid-fast bacillus not limited to the lungs). D overstates the role of HIV; TB is not only an opportunistic HIV infection.",
       "A, B, and C"
     ],
     "18": [
@@ -1340,9 +1400,14 @@
       "Thick mucus blocks pancreatic ducts, so digestive enzymes do not reach the intestine and growth is delayed."
     ],
     "21": [
-      null,
-      "Thick bronchiolar mucus causes air trapping, atelectasis, repeated infections, and irreversible lung damage (1–4). “Black meconium” is not a bronchiole effect, and no listed combo is 1–4 alone.",
-      "Air trapping, atelectasis, repeated infections, and irreversible lung damage (1–4)"
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      "Thick bronchiolar mucus causes air trapping, atelectasis, repeated infections, and irreversible lung damage (1–4). “Black meconium” is not a bronchiole effect. (Gould test bank, Ch. 13; the form had no 1–4-only combo choice, so this item is graded as select-all on the listed effects.)",
+      "A, B, C, and D"
     ],
     "22": [
       1,
@@ -1361,8 +1426,12 @@
       "Barrel chest in emphysema reflects air trapping, hyperinflation, and an increased residual volume."
     ],
     "26": [
-      null,
-      "In emphysema the gas-exchange surface is reduced, elastic-fiber breakdown may be genetic (α1-antitrypsin), and expiration is impaired. V/Q does not stay constant, and no combo option is listed.",
+      [
+        0,
+        1,
+        3
+      ],
+      "In emphysema the gas-exchange surface is reduced, elastic-fiber breakdown may be genetic (α1-antitrypsin), and expiration is impaired. The ventilation/perfusion ratio does not stay constant. (Gould test bank, Ch. 13, asked in the “does NOT apply” form.)",
       "A, B, and D"
     ],
     "27": [
@@ -1386,8 +1455,12 @@
       "Edema fluid makes the lungs stiffer and interferes with expansion and oxygen transfer, producing severe hypoxia."
     ],
     "32": [
-      null,
-      "Left-sided heart failure, volume overload, and inhaled toxins can cause pulmonary edema. Hyperproteinemia would raise oncotic pressure and does not cause edema; no combo option is listed.",
+      [
+        0,
+        1,
+        2
+      ],
+      "Left-sided heart failure, volume overload, and inhaled toxins can cause pulmonary edema. Hyperproteinemia would raise oncotic pressure and does not cause edema. (Gould test bank, Ch. 13, asked in the “NOT a cause” form.)",
       "A, B, and C"
     ],
     "33": [
@@ -1399,9 +1472,13 @@
       "Air distal to a complete airway obstruction is absorbed, and those alveoli collapse (absorption atelectasis)."
     ],
     "35": [
-      null,
-      "Flail chest is several ribs fractured at two sites; paradoxical motion can impair venous return and cardiac output. A describes an open chest wound, and tracheal/mediastinal shift toward the unaffected side is more typical of tension pneumothorax.",
-      "B and D"
+      [
+        1,
+        2,
+        3
+      ],
+      "Flail chest is several ribs fractured at two sites. During inspiration the flail segment moves inward and the mediastinum is pushed toward the unaffected side; the resulting mediastinal flutter impairs venous return and cardiac output. An open puncture wound describes an open pneumothorax, not flail chest. (Gould 8th ed., course deck, and test bank, Ch. 13.)",
+      "B, C, and D"
     ],
     "36": [
       2,
@@ -1424,8 +1501,8 @@
       "After a flulike prodrome, SARS typically progresses to interstitial congestion, dyspnea, and a dry cough."
     ],
     "41": [
-      0,
-      "A persistent, often nonproductive cough in a smoker is an important early warning; hemoptysis and weight loss tend to appear later."
+      3,
+      "In a smoker, hemoptysis and weight loss is the significant early sign of bronchogenic carcinoma in this item; a frequent nonproductive cough is less specific. (Gould test bank, Ch. 13.)"
     ],
     "42": [
       3,
@@ -1704,8 +1781,8 @@
       "A very rapid rate shortens diastole, so ventricular filling and stroke volume fall."
     ],
     "10": [
-      2,
-      "An occlusive thrombus in situ is more likely to cause extensive, permanent infarction than a transient embolus or an arrhythmia alone."
+      1,
+      "An embolus lodges suddenly, leaving no time for collateral circulation to develop, so infarction is more extensive and permanent than with a gradually forming thrombus. (Gould test bank, Ch. 12; course review guide.)"
     ],
     "11": [
       1,
@@ -2078,8 +2155,8 @@
       "Esophageal varices form because portal hypertension raises hydrostatic pressure in portosystemic collateral veins."
     ],
     "58": [
-      2,
-      "The third (end) stage of alcoholic liver disease is cirrhosis: a small, firm, nodular liver with portal hypertension."
+      3,
+      "Third-stage alcoholic hepatitis is indicated by decreased production of blood clotting factors. A small, firm, nodular liver with portal hypertension reflects cirrhosis rather than this stage. (Gould test bank, Ch. 17; course review guide.)"
     ],
     "59": [
       2,

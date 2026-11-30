@@ -1,7 +1,7 @@
 {
   "id": "chapter-17-practice",
-  "title": "Chapter 17 Practice Test",
-  "blurb": "Digestive system practice.",
+  "title": "Chapter 17: Digestive System Disorders — Practice Test",
+  "blurb": "Practice for Chapter 17: Digestive System Disorders.",
   "questions": [
     {
       "prompt": "Pt is suffering from inflammation that developed on the intestinal wall and is complaining of pain and intolerance to food. Nurse caring for the paitent knows this problem is temporarily localized and inflammation is walled of with many lymph nodes due to?",
@@ -1000,9 +1000,10 @@
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
-      "suggestedIndex": 2,
-      "suggestedLabel": "C. A small, firm, nodular liver and portal hypertension",
-      "suggestedRationale": "The third (end) stage of alcoholic liver disease is cirrhosis: a small, firm, nodular liver with portal hypertension."
+      "suggestedIndex": 3,
+      "suggestedLabel": "D. Decreased production of blood clotting factors",
+      "suggestedRationale": "Third-stage alcoholic hepatitis is indicated by decreased production of blood clotting factors. A small, firm, nodular liver with portal hypertension reflects cirrhosis rather than this stage. (Gould test bank, Ch. 17; course review guide.)",
+      "suggestedIndices": null
     },
     {
       "prompt": "A factor that may precipitate encephalopathy with cirrhosis is the elevated and with increased bleeding in the digestive tract",

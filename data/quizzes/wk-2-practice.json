@@ -44,7 +44,24 @@
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
-      "source": "form"
+      "source": "form",
+      "suggestedRationale": "Classic examples of inflammatory chemical mediators include histamine and prostaglandins; leukotrienes, bradykinin, cytokines, and complement are also mediators. (Gould test bank, Ch. 5.) The source form asked students to write them out.",
+      "suggestedIndex": null,
+      "suggestedIndices": null,
+      "suggestedLabel": "Histamine and prostaglandins (also leukotrienes, bradykinin, cytokines, complement, and related mediators)",
+      "acceptedKeywords": [
+        "histamine",
+        "prostaglandin",
+        "leukotriene",
+        "bradykinin",
+        "cytokine",
+        "interleukin",
+        "complement",
+        "serotonin",
+        "thromboxane",
+        "chemokine",
+        "platelet-activating"
+      ]
     },
     {
       "prompt": "Edema associated with inflammation results from",

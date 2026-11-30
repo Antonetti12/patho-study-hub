@@ -1,7 +1,7 @@
 {
   "id": "chapter-13-practice",
-  "title": "Chapter 13 Practice Test",
-  "blurb": "Respiratory practice (chapter 13).",
+  "title": "Chapter 13: Respiratory System Disorders — Practice Test",
+  "blurb": "Respiratory practice for Chapter 13: Respiratory System Disorders.",
   "questions": [
     {
       "prompt": "What is the result of one relaxing their external intercostal muscles and their diaphragm?",
@@ -305,14 +305,19 @@
         "TB is an acid-fast bacillus which is very resistant to many disinfectants and is not limited to just lungs",
         "TB occurs due to HIV and is an opportunistic infection"
       ],
-      "kind": "multiple_choice",
+      "kind": "multiple_select",
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
       "suggestedIndex": null,
       "suggestedLabel": "A, B, and C",
-      "suggestedRationale": "A, B, and C are true of TB (reactivation when resistance falls, caseous tubercles, acid-fast bacillus not limited to the lungs). D overstates the role of HIV; TB is not only an opportunistic HIV infection."
+      "suggestedRationale": "A, B, and C are true of TB (reactivation when resistance falls, caseous tubercles, and an acid-fast bacillus not limited to the lungs). D overstates the role of HIV; TB is not only an opportunistic HIV infection.",
+      "suggestedIndices": [
+        0,
+        1,
+        2
+      ]
     },
     {
       "prompt": "True or False: Histoplasmosis is a fungal infection",
@@ -370,20 +375,22 @@
         "atelectasis.",
         "repeated infections.",
         "irreversible damage to lung tissue.",
-        "Black Meconium",
-        "1, 2",
-        "2, 4, 5",
-        "1, 3, 4",
-        "1, 2, 3, 4,5"
+        "Black Meconium"
       ],
-      "kind": "multiple_choice",
+      "kind": "multiple_select",
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
       "suggestedIndex": null,
-      "suggestedLabel": "Air trapping, atelectasis, repeated infections, and irreversible lung damage (1–4)",
-      "suggestedRationale": "Thick bronchiolar mucus causes air trapping, atelectasis, repeated infections, and irreversible lung damage (1–4). “Black meconium” is not a bronchiole effect, and no listed combo is 1–4 alone."
+      "suggestedLabel": "A, B, C, and D",
+      "suggestedRationale": "Thick bronchiolar mucus causes air trapping, atelectasis, repeated infections, and irreversible lung damage (1–4). “Black meconium” is not a bronchiole effect. (Gould test bank, Ch. 13; the form had no 1–4-only combo choice, so this item is graded as select-all on the listed effects.)",
+      "suggestedIndices": [
+        0,
+        1,
+        2,
+        3
+      ]
     },
     {
       "prompt": "Why does hypercalcemia occur with bronchogenic carcinoma?",
@@ -465,14 +472,19 @@
         "The ventilation/perfusion ratio remains constant.",
         "Expiration is impaired."
       ],
-      "kind": "multiple_choice",
+      "kind": "multiple_select",
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
       "suggestedIndex": null,
       "suggestedLabel": "A, B, and D",
-      "suggestedRationale": "In emphysema the gas-exchange surface is reduced, elastic-fiber breakdown may be genetic (α1-antitrypsin), and expiration is impaired. V/Q does not stay constant, and no combo option is listed."
+      "suggestedRationale": "In emphysema the gas-exchange surface is reduced, elastic-fiber breakdown may be genetic (α1-antitrypsin), and expiration is impaired. The ventilation/perfusion ratio does not stay constant. (Gould test bank, Ch. 13, asked in the “does NOT apply” form.)",
+      "suggestedIndices": [
+        0,
+        1,
+        3
+      ]
     },
     {
       "prompt": "What is the cause of chronic bronchitis?",
@@ -567,14 +579,19 @@
         "Inhalation of toxic gases",
         "Hyperproteinemia and increasing osmotic pressure of the blood"
       ],
-      "kind": "multiple_choice",
+      "kind": "multiple_select",
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
       "suggestedIndex": null,
       "suggestedLabel": "A, B, and C",
-      "suggestedRationale": "Left-sided heart failure, volume overload, and inhaled toxins can cause pulmonary edema. Hyperproteinemia would raise oncotic pressure and does not cause edema; no combo option is listed."
+      "suggestedRationale": "Left-sided heart failure, volume overload, and inhaled toxins can cause pulmonary edema. Hyperproteinemia would raise oncotic pressure and does not cause edema. (Gould test bank, Ch. 13, asked in the “NOT a cause” form.)",
+      "suggestedIndices": [
+        0,
+        1,
+        2
+      ]
     },
     {
       "prompt": "What is a large-sized pulmonary embolus likely to cause?",
@@ -618,14 +635,19 @@
         "The mediastinum shifts toward the unaffected side",
         "Venous return is impaired and cardiac output is reduced"
       ],
-      "kind": "multiple_choice",
+      "kind": "multiple_select",
       "answerKnown": false,
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
       "suggestedIndex": null,
-      "suggestedLabel": "B and D",
-      "suggestedRationale": "Flail chest is several ribs fractured at two sites; paradoxical motion can impair venous return and cardiac output. A describes an open chest wound, and tracheal/mediastinal shift toward the unaffected side is more typical of tension pneumothorax."
+      "suggestedLabel": "B, C, and D",
+      "suggestedRationale": "Flail chest is several ribs fractured at two sites. During inspiration the flail segment moves inward and the mediastinum is pushed toward the unaffected side; the resulting mediastinal flutter impairs venous return and cardiac output. An open puncture wound describes an open pneumothorax, not flail chest. (Gould 8th ed., course deck, and test bank, Ch. 13.)",
+      "suggestedIndices": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "prompt": "Which of the following is a manifestation of a simple closed pneumothorax?",
@@ -729,9 +751,10 @@
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
-      "suggestedIndex": 0,
-      "suggestedLabel": "A. Frequent nonproductive cough",
-      "suggestedRationale": "A persistent, often nonproductive cough in a smoker is an important early warning; hemoptysis and weight loss tend to appear later."
+      "suggestedIndex": 3,
+      "suggestedLabel": "D. Hemoptysis and weight loss",
+      "suggestedRationale": "In a smoker, hemoptysis and weight loss is the significant early sign of bronchogenic carcinoma in this item; a frequent nonproductive cough is less specific. (Gould test bank, Ch. 13.)",
+      "suggestedIndices": null
     },
     {
       "prompt": "Which of the following drugs in an inhaler would likely be carried by individuals to provide immediate control of acute asthma attacks?",

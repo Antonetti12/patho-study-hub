@@ -191,9 +191,10 @@
       "correctIndex": null,
       "correctLabel": null,
       "source": "form",
-      "suggestedIndex": 2,
-      "suggestedLabel": "C. a thrombus.",
-      "suggestedRationale": "An occlusive thrombus in situ is more likely to cause extensive, permanent infarction than a transient embolus or an arrhythmia alone."
+      "suggestedIndex": 1,
+      "suggestedLabel": "B. an embolus.",
+      "suggestedRationale": "An embolus lodges suddenly, leaving no time for collateral circulation to develop, so infarction is more extensive and permanent than with a gradually forming thrombus. (Gould test bank, Ch. 12; course review guide.)",
+      "suggestedIndices": null
     },
     {
       "prompt": "Heart block, in which a conduction delay at the AV node results in intermittent missed ventricular contractions, is called",
