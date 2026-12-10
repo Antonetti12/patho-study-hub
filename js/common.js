@@ -30,7 +30,7 @@
     const map = {
       home: /(?:^|\/)(index\.html)?$/.test(path) && path.indexOf("/powerpoints") === -1 && path.indexOf("/practice") === -1 && path.indexOf("/docs") === -1 && path.indexOf("/videos") === -1 && path.indexOf("/review-guides") === -1 && path.indexOf("/downloads") === -1 && path.indexOf("/concept-maps") === -1,
       powerpoints: path.indexOf("/powerpoints") !== -1,
-      practice: path.indexOf("/practice") !== -1,
+      practice: path.indexOf("/practice") !== -1 || path.indexOf("/quiz-reviews") !== -1,
       docs: path.indexOf("/docs") !== -1,
       videos: path.indexOf("/videos") !== -1,
       guides: path.indexOf("/review-guides") !== -1,

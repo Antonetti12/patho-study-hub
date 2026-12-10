@@ -1,0 +1,18 @@
+/* Weekly quiz reviews */
+.qr-wrap { max-width: 900px; }
+.qr-covers { color: var(--teal-deep); font-weight: 600; }
+.qr-toolbar[hidden] { display: none; }
+.qr-toolbar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 0 0 14px; }
+.qr-toggle { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; cursor: pointer; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; }
+.qr-toggle input { accent-color: var(--teal); width: 16px; height: 16px; }
+.qr-missed-note { color: var(--muted); font-size: 14px; }
+.q-card .qr-ch { float: right; font-size: 11px; font-weight: 700; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+.q-card h2 { clear: both; }
+.q-hint.sata { color: var(--teal-deep); font-weight: 600; }
+.q-feedback .qr-line { font-weight: 500; margin: 4px 0 0; color: var(--ink); }
+.q-feedback .qr-line strong { font-weight: 700; }
+.q-feedback .why { margin-top: 6px; }
+.q-card.is-filtered { display: none; }
+.results .qr-break { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.results .qr-break span { background: rgba(255,255,255,0.1); border-radius: 999px; padding: 3px 10px; font-size: 13px; }
+@media (max-width: 520px) { .quiz-actions .btn { flex: 1 1 auto; text-align: center; } }
