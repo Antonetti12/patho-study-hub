@@ -509,3 +509,19 @@ code { font-size: 0.92em; }
 .resource .guide-meta { display: block; font-size: 0.82em; color: var(--muted); font-weight: 400; }
 .resource.soon { opacity: 0.6; cursor: default; background: #fff; border-style: dashed; }
 .resource.soon:hover { border-color: var(--line); background: #fff; color: inherit; }
+
+/* Eight nav items need more room: switch to the Menu button below 1100px */
+.nav a { white-space: nowrap; }
+@media (max-width: 1100px) {
+  .nav-toggle { display: inline-flex; }
+  .nav {
+    display: none;
+    position: absolute; left: 0; right: 0; top: var(--header-h);
+    background: var(--navy-2);
+    flex-direction: column; align-items: stretch;
+    padding: 8px 12px 16px;
+    border-bottom: 3px solid var(--teal);
+  }
+  .nav.is-open { display: flex; }
+}
+.chip.map { background: var(--green); }
