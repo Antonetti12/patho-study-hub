@@ -170,6 +170,24 @@
     results.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
+  function rationaleFigure(im) {
+    var fig = document.createElement("figure");
+    fig.className = "q-fig";
+    var img = document.createElement("img");
+    img.src = "../" + im.f; img.alt = im.t; img.loading = "lazy"; img.width = im.w; img.height = im.h;
+    fig.appendChild(img);
+    var cap = document.createElement("figcaption");
+    function link(text, href) { var a = document.createElement("a"); a.href = href; a.target = "_blank"; a.rel = "noopener"; a.textContent = text; return a; }
+    cap.appendChild(document.createTextNode("Image: \u201c" + im.t + "\u201d by " + im.a + ", "));
+    cap.appendChild(link(im.l, im.lu));
+    cap.appendChild(document.createTextNode(", via "));
+    cap.appendChild(link("Wikimedia Commons", im.s));
+    cap.appendChild(document.createTextNode(". " + im.m + " "));
+    cap.appendChild(link("All image credits", "../credits/index.html"));
+    fig.appendChild(cap);
+    return fig;
+  }
+
   function feedback(ok, yours, correctText, q) {
     var fb = el("div", "q-feedback " + (ok ? "ok" : "bad"));
     fb.appendChild(el("div", null, ok ? "Correct" : "Incorrect"));
@@ -181,6 +199,7 @@
       why.appendChild(document.createTextNode(q.r));
       fb.appendChild(why);
     }
+    if (q.im) fb.appendChild(rationaleFigure(q.im));
     return fb;
   }
 

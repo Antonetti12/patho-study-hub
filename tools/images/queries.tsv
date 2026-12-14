@@ -1,0 +1,337 @@
+ch01-atrophy	muscle atrophy diagram
+ch01-hypertrophy	hypertrophy hyperplasia cell size diagram
+ch01-hyperplasia	hyperplasia histology endometrial
+ch01-metaplasia-dysplasia	metaplasia dysplasia epithelium diagram
+ch01-cell-injury-ischemia-hypoxia	reversible irreversible cell injury diagram
+ch01-necrosis-infarction-gangrene	necrosis types apoptosis diagram
+ch26-technostress-ts	stress response HPA axis diagram
+ch26-stress-induced-acute-renal-failure	nephron kidney diagram
+ch26-stress-ulcers	stomach ulcer endoscopy
+ch26-infection-slowed-healing-prolonged-stress	cortisol stress immune system diagram
+ch26-posttraumatic-stress-disorder-ptsd	amygdala hippocampus prefrontal fear brain diagram
+ch02-edema-excess-interstitial-fluid	edema pitting
+ch02-dehydration-hypovolemia	body fluid compartments diagram
+ch02-third-spacing	fluid compartments intracellular extracellular interstitial diagram
+ch02-hyponatremia-low-serum-na-135-meq-l	sodium regulation kidney aldosterone diagram
+ch02-hypernatremia-high-serum-na-145-meq-l	antidiuretic hormone ADH water reabsorption diagram
+ch02-hypokalemia-3-5-meq-l	hypokalemia ECG U wave
+ch02-hyperkalemia-5-0-meq-l	hyperkalemia ECG peaked T waves
+ch02-hypocalcemia-4-meq-l-8-5-mg-dl	Chvostek sign Trousseau sign
+ch02-hypercalcemia-5-meq-l-10-5-mg-dl	calcium homeostasis parathyroid hormone calcitonin diagram
+ch02-hypophosphatemia-hyperphosphatemia	phosphate calcium homeostasis diagram
+ch02-hypomagnesemia-hypermagnesemia	magnesium electrolyte diagram
+ch02-hypochloremia-hyperchloremia	electrolytes sodium chloride cell membrane diagram
+ch02-respiratory-acidosis	respiratory acidosis bicarbonate buffer system diagram
+ch02-respiratory-alkalosis	respiratory alkalosis hyperventilation acid base diagram
+ch02-metabolic-acidosis	acid-base disorders Davenport diagram
+ch02-metabolic-alkalosis	acid-base balance pH blood diagram
+ch05-acute-inflammatory-complications-abscess	abscess skin
+ch05-chronic-inflammation-granulomatous-disease	granuloma histology
+ch05-scar-complications-contractures-adhesions-stenos	keloid scar
+ch05-partial-thickness-burns-superficial-1st-deep-2nd	burn depth classification diagram degrees
+ch05-full-thickness-burns-3rd-4th	burn depth classification skin layers
+ch05-burn-shock-inhalation-injury-hypermetabolism	rule of nines burn diagram
+ch07-cytokine-storm-ards	cytokine storm diagram
+ch07-transplant-rejection-host-vs-graft-graft-vs-host	graft versus host disease transplant rejection diagram
+ch07-type-i-allergic-reactions-hay-fever-asthma-food	type I hypersensitivity mast cell IgE diagram
+ch07-anaphylaxis-anaphylactic-shock	anaphylaxis diagram
+ch07-type-ii-cytotoxic-hypersensitivity-transfusion-r	type II hypersensitivity diagram
+ch07-type-iii-immune-complex-hypersensitivity-glomeru	type III hypersensitivity immune complex diagram
+ch07-type-iv-cell-mediated-hypersensitivity-contact-d	type IV hypersensitivity T cell diagram
+ch07-systemic-lupus-erythematosus-sle	lupus malar rash
+ch07-primary-secondary-immunodeficiency	immune system B cell T cell diagram
+ch07-hiv-infection-acquired-immunodeficiency-syndrome	HIV virion structure diagram
+ch06-candidiasis-thrush-vaginitis	oral candidiasis thrush
+ch06-malaria-plasmodium	Plasmodium life cycle malaria CDC
+ch06-amebic-dysentery-giardiasis	Giardia lamblia trophozoite
+ch06-chlamydial-mycoplasmal-infections	Chlamydia trachomatis life cycle elementary body
+ch06-rickettsial-infections-typhus-rocky-mountain-spo	Rocky Mountain spotted fever rash
+ch06-prion-diseases-creutzfeldt-jakob-disease-kuru-fa	prion protein misfolding diagram
+ch06-helminth-infections-pinworms-hookworms-tapeworms	helminth parasitic worm life cycle CDC
+ch06-septicemia-endotoxic-septic-shock	sepsis pathophysiology diagram
+ch06-influenza-flu	influenza virus structure diagram
+ch08-allergic-contact-dermatitis	allergic contact dermatitis
+ch08-irritant-contact-dermatitis	irritant contact dermatitis hands
+ch08-urticaria-hives	urticaria hives
+ch08-atopic-dermatitis-eczema	atopic dermatitis
+ch08-psoriasis	psoriasis plaque
+ch08-pemphigus	pemphigus vulgaris
+ch08-scleroderma	scleroderma systemic sclerosis hands
+ch08-dupuytren-s-contracture	Dupuytren contracture hand
+ch08-acne-vulgaris	acne vulgaris
+ch08-cellulitis-erysipelas	cellulitis leg
+ch08-furuncles-boils-and-carbuncles	furuncle boil carbuncle
+ch08-impetigo	impetigo
+ch08-acute-necrotizing-fasciitis	necrotizing fasciitis
+ch08-leprosy-hansen-disease	leprosy Hansen disease
+ch08-herpes-simplex-hsv-1-and-hsv-2	herpes labialis cold sore
+ch08-herpes-zoster-shingles	herpes zoster shingles rash
+ch08-verrucae-warts-hpv	common wart verruca vulgaris
+ch08-candidiasis-candida-albicans	Candida albicans
+ch08-tinea-capitis-scalp-ringworm	tinea capitis
+ch08-tinea-corporis-body-ringworm	tinea corporis ringworm
+ch08-tinea-pedis-athlete-s-foot	tinea pedis athlete's foot
+ch08-tinea-unguium-onychomycosis	onychomycosis toenail
+ch08-scabies	scabies
+ch08-pediculosis-lice	head louse Pediculus humanus capitis
+ch08-seborrheic-keratoses	seborrheic keratosis
+ch08-actinic-solar-keratoses	actinic keratosis
+ch08-squamous-cell-carcinoma-scc	squamous cell carcinoma skin
+ch08-basal-cell-carcinoma-bcc	basal cell carcinoma
+ch08-malignant-melanoma	melanoma ABCDE
+ch08-kaposi-sarcoma	Kaposi sarcoma
+ch14-tardive-dyskinesia	basal ganglia diagram
+ch14-increased-intracranial-pressure-icp	Monro-Kellie intracranial pressure diagram
+ch14-brain-herniation-transtentorial-uncal-tonsillar	brain herniation types diagram
+ch14-brain-tumors-primary-gliomas-secondary-metastase	glioblastoma MRI
+ch14-transient-ischemic-attack-tia	circle of Willis diagram
+ch14-cerebrovascular-accident-cva-stroke	ischemic stroke hemorrhagic stroke diagram
+ch14-cerebral-berry-aneurysm	cerebral aneurysm berry diagram
+ch14-meningitis	meninges layers diagram
+ch14-brain-abscess	brain abscess CT
+ch14-encephalitis-arboviruses-lyme-hsv-1-naegleria-fo	Naegleria fowleri CDC
+ch14-reye-syndrome	Reye syndrome
+ch14-guillain-barr-syndrome	Guillain-Barré syndrome demyelination diagram
+ch14-poliomyelitis-post-polio-syndrome	poliomyelitis
+ch14-herpes-zoster-shingles	dermatome map
+ch14-rabies-tetanus	rabies virus
+ch14-traumatic-brain-injury-hematomas-epidural-subdur	epidural hematoma subdural hematoma diagram
+ch14-spinal-cord-injury-spinal-shock-autonomic-dysref	spinal cord cross section diagram tracts
+ch14-hydrocephalus-communicating-noncommunicating	hydrocephalus ventricles diagram
+ch14-spina-bifida-occulta-meningocele-myelomeningocel	spina bifida types diagram
+ch14-cerebral-palsy-spastic-dyskinetic-ataxic-mixed	cerebral palsy
+ch14-seizure-disorders-generalized-absence-partial	EEG seizure
+ch14-status-epilepticus	electroencephalogram seizure spike wave
+ch14-multiple-sclerosis-ms	multiple sclerosis demyelination diagram
+ch14-parkinson-disease-paralysis-agitans	Parkinson disease substantia nigra diagram
+ch14-amyotrophic-lateral-sclerosis-als	amyotrophic lateral sclerosis motor neuron diagram
+ch14-myasthenia-gravis	myasthenia gravis neuromuscular junction diagram
+ch14-huntington-disease	Huntington disease caudate atrophy
+ch14-alzheimer-disease	Alzheimer disease brain amyloid plaques neurofibrillary tangles diagram
+ch14-aids-dementia-complex-hiv-encephalopathy-vascula	vascular dementia brain
+ch14-schizophrenia	schizophrenia dopamine pathways diagram
+ch14-major-depressive-disorder	depression neurotransmitters serotonin diagram
+ch14-panic-disorder	amygdala fear response diagram
+ch14-herniated-intervertebral-disc	herniated disc diagram
+ch15-stye-hordeolum	hordeolum stye
+ch15-conjunctivitis-pinkeye	conjunctivitis
+ch15-trachoma	trachoma trichiasis
+ch15-keratitis-herpes-simplex-chemical	keratitis cornea
+ch15-chronic-open-angle-wide-angle-glaucoma	glaucoma open angle aqueous humor diagram
+ch15-acute-narrow-angle-closed-angle-glaucoma	angle closure glaucoma diagram
+ch15-cataracts	cataract
+ch15-retinal-detachment	retinal detachment diagram
+ch15-age-related-macular-degeneration-amd-dry-wet	macular degeneration
+ch15-conductive-sensorineural-hearing-loss-ototoxicit	ear anatomy diagram
+ch15-otitis-media	otitis media tympanic membrane
+ch15-otitis-externa-swimmer-s-ear	otitis externa
+ch15-otosclerosis	otosclerosis stapes diagram
+ch15-m-ni-re-syndrome	Meniere disease endolymphatic hydrops inner ear diagram
+ch09-fracture-complications-compartment-syndrome-fat	compartment syndrome diagram
+ch09-joint-dislocation	shoulder dislocation
+ch09-sprains-strains-avulsion	ankle sprain ligament diagram
+ch09-muscle-tears-1st-3rd-degree	muscle strain grades diagram
+ch09-repetitive-strain-injury-tendinitis-carpal-tunne	carpal tunnel syndrome diagram median nerve
+ch09-osteoporosis	osteoporosis bone comparison
+ch09-rickets-osteomalacia	rickets
+ch09-paget-disease-osteitis-deformans	Paget disease of bone
+ch09-osteomyelitis	osteomyelitis
+ch09-abnormal-spinal-curvatures-lordosis-kyphosis-sco	scoliosis kyphosis lordosis diagram
+ch09-bone-tumors-osteosarcoma-chondrosarcoma-ewing-sa	osteosarcoma
+ch09-duchenne-muscular-dystrophy	Duchenne muscular dystrophy Gowers
+ch09-primary-fibromyalgia-syndrome	fibromyalgia tender points
+ch09-myositis-polymyositis-dermatomyositis-toxic	dermatomyositis heliotrope rash
+ch09-osteoarthritis-oa	osteoarthritis joint diagram
+ch09-rheumatoid-arthritis-ra	rheumatoid arthritis hands
+ch09-juvenile-rheumatoid-arthritis-jra	juvenile idiopathic arthritis
+ch09-infectious-septic-arthritis	septic arthritis
+ch09-psoriatic-arthritis	psoriatic arthritis
+ch09-gout-gouty-arthritis	gout toe tophi
+ch09-ankylosing-spondylitis	ankylosing spondylitis bamboo spine
+ch09-bursitis	bursitis diagram
+ch04-phantom-limb-pain	phantom limb pain
+ch04-migraine-headache	migraine aura
+ch04-tension-sinus-tmj-headaches	paranasal sinuses diagram
+ch04-intracranial-headache	headache pain sensitive structures head
+ch04-central-pain-syndrome	pain pathway spinothalamic diagram
+ch04-neuropathic-pain	nociceptor pain pathway diagram
+ch04-ischemic-pain	peripheral artery disease ischemia
+ch04-acute-pain	gate control theory pain diagram
+ch04-chronic-pain	pain pathways ascending descending
+ch04-cancer-related-pain	World Health Organization analgesic ladder
+ch04-referred-pain	referred pain map
+ch25-disuse-atrophy-osteoporosis-contractures	joint contracture
+ch25-decubitus-pressure-ulcers	pressure ulcer stages diagram
+ch25-orthostatic-hypotension	orthostatic hypotension baroreceptor reflex diagram
+ch25-deep-vein-thrombosis-dvt-pulmonary-embolism	deep vein thrombosis
+ch25-atelectasis-hypostatic-pneumonia	atelectasis
+ch25-constipation-negative-nitrogen-balance	large intestine diagram
+ch25-urinary-stasis-uti-renal-calculi	urinary tract diagram
+ch13-infectious-rhinitis-sinusitis	sinusitis paranasal sinuses
+ch13-epiglottitis-haemophilus-influenzae-type-b	epiglottitis thumb sign
+ch13-laryngotracheobronchitis-croup	croup steeple sign
+ch13-scarlet-fever	scarlet fever strawberry tongue rash
+ch13-pneumonia-lobar-bronchopneumonia-viral-atypical	lobar pneumonia chest x-ray
+ch13-rsv-bronchiolitis	respiratory syncytial virus bronchiolitis
+ch13-tuberculosis-mycobacterium-tuberculosis-histopla	tuberculosis chest x-ray
+ch13-sars-covid-19-coronavirus-infections	SARS-CoV-2 virus structure illustration
+ch13-anthrax-bacillus-anthracis	Bacillus anthracis
+ch13-cystic-fibrosis-cf	cystic fibrosis CFTR mucus diagram
+ch13-lung-cancer-bronchogenic-carcinoma	lung cancer chest x-ray CT
+ch13-aspiration-airway-obstruction	Heimlich maneuver choking
+ch13-obstructive-sleep-apnea-osa	obstructive sleep apnea airway diagram
+ch13-asthma-status-asthmaticus	asthma bronchiole airway diagram
+ch13-cor-pulmonale-copd-right-heart-failure	cor pulmonale
+ch13-emphysema	emphysema alveoli diagram
+ch13-chronic-bronchitis	chronic bronchitis airway diagram
+ch13-bronchiectasis	bronchiectasis
+ch13-pneumoconioses-silicosis-asbestosis-coal-worker	asbestosis silicosis lung
+ch13-pulmonary-edema	pulmonary edema chest x-ray
+ch13-pulmonary-embolus-pe	pulmonary embolism diagram
+ch13-atelectasis	atelectasis diagram
+ch13-pleural-effusion	pleural effusion chest x-ray
+ch13-pneumothorax-simple-open-tension	pneumothorax tension diagram
+ch13-flail-chest	flail chest
+ch13-infant-respiratory-distress-syndrome-irds	respiratory distress syndrome newborn surfactant
+ch13-adult-acute-respiratory-distress-syndrome-ards	ARDS chest x-ray
+ch13-acute-respiratory-failure	respiratory system gas exchange diagram
+ch12-atherosclerosis-coronary-artery-disease	atherosclerosis plaque diagram
+ch12-angina-pectoris-classic-prinzmetal-variant	coronary arteries diagram
+ch12-myocardial-infarction-stemi-nstemi	myocardial infarction diagram
+ch12-cardiac-dysrhythmias-conduction-blocks	cardiac conduction system diagram
+ch12-left-sided-congestive-heart-failure	heart failure diagram
+ch12-right-sided-congestive-heart-failure	jugular venous distension peripheral edema heart failure
+ch12-ventricular-septal-defect-vsd	ventricular septal defect diagram
+ch12-tetralogy-of-fallot	tetralogy of Fallot diagram
+ch12-rheumatic-fever-rheumatic-heart-disease	rheumatic heart disease
+ch12-infective-endocarditis-subacute-acute	infective endocarditis
+ch12-pericarditis-cardiac-tamponade	pericarditis cardiac tamponade diagram
+ch12-peripheral-vascular-disease-iliac-femoral-athero	peripheral artery disease diagram
+ch12-varicose-veins-venous-ulcers	varicose veins venous valve diagram
+ch12-essential-primary-hypertension	blood pressure regulation renin angiotensin aldosterone diagram
+ch12-circulatory-shock-all-types	shock circulatory diagram
+ch10-iron-deficiency-anemia	iron deficiency anemia blood smear
+ch10-pernicious-anemia-vitamin-b-deficiency	macrocytic anemia blood smear
+ch10-aplastic-anemia	hematopoiesis bone marrow diagram
+ch10-hemolytic-anemias	hemolytic anemia blood smear
+ch10-sickle-cell-anemia-sickle-cell-trait	sickle cell anemia diagram
+ch10-thalassemia-cooley-anemia	thalassemia
+ch10-hemophilia-a	hemophilia coagulation cascade diagram
+ch10-von-willebrand-disease	von Willebrand factor platelet diagram
+ch10-disseminated-intravascular-coagulation-dic	coagulation cascade diagram
+ch10-thrombophilia-hemochromatosis	hemochromatosis
+ch10-myelodysplastic-syndrome-mds	myelodysplastic syndrome bone marrow
+ch10-polycythemia-vera-secondary-polycythemia	polycythemia vera
+ch10-acute-chronic-leukemias	leukemia blood smear
+ch10-multiple-myeloma	multiple myeloma plasma cells
+ch10-peripheral-vascular-disease-atherosclerosis	atherosclerosis stages diagram
+ch10-aortic-aneurysms-saccular-fusiform-dissecting	aortic aneurysm types diagram
+ch10-varicose-veins	varicose veins
+ch10-thrombophlebitis-phlebothrombosis	thrombophlebitis
+ch11-lymphadenopathy	lymph node anatomy diagram
+ch11-hodgkin-lymphoma	Reed-Sternberg cell
+ch11-non-hodgkin-lymphoma	non-Hodgkin lymphoma
+ch11-multiple-myeloma-plasma-cell-myeloma	multiple myeloma bone lesions skull
+ch11-lymphedema	lymphedema arm
+ch11-elephantiasis-filariasis	elephantiasis lymphatic filariasis
+ch11-castleman-disease-unicentric-multicentric	lymphatic system diagram
+ch16-type-1-diabetes-mellitus	pancreatic islet beta cell insulin diagram
+ch16-type-2-diabetes-mellitus	insulin resistance glucose uptake diagram
+ch16-diabetic-ketoacidosis-dka	diabetic ketoacidosis diagram
+ch16-hypoglycemia-insulin-shock	glucose homeostasis insulin glucagon diagram
+ch16-hyperosmolar-hyperglycemic-nonketotic-coma-hhnk	diabetes complications diagram
+ch16-hyperparathyroidism	parathyroid glands diagram
+ch16-hypoparathyroidism	parathyroid hormone calcium feedback diagram
+ch16-pituitary-adenoma	pituitary gland hormones diagram
+ch16-growth-hormone-disorders-acromegaly-gigantism-dw	acromegaly
+ch16-diabetes-insipidus-di	antidiuretic hormone posterior pituitary diagram
+ch16-syndrome-of-inappropriate-adh-siadh	ADH vasopressin kidney collecting duct diagram
+ch16-goiter-endemic-goitrogen-toxic	goiter
+ch16-hyperthyroidism-graves-disease-thyrotoxic-storm	Graves disease exophthalmos
+ch16-hypothyroidism-myxedema-cretinism	hypothyroidism thyroid feedback loop diagram
+ch16-pheochromocytoma	adrenal gland diagram
+ch16-cushing-syndrome	Cushing syndrome moon face
+ch16-addison-disease	adrenal cortex hormones diagram
+ch16-multiple-endocrine-neoplasia-type-i-men-i	endocrine glands diagram
+ch17-cleft-lip-cleft-palate	cleft lip palate
+ch17-oral-infections-caries-periodontitis	dental caries periodontitis diagram tooth
+ch17-oral-cancer-leukoplakia	oral leukoplakia
+ch17-esophageal-atresia	esophageal atresia tracheoesophageal fistula diagram
+ch17-esophageal-cancer	esophageal cancer
+ch17-hiatal-hernia-sliding-rolling	hiatal hernia diagram
+ch17-gastroesophageal-reflux-disease-gerd	gastroesophageal reflux disease diagram
+ch17-gastritis-acute-chronic	gastritis endoscopy
+ch17-peptic-ulcer-disease-stress-ulcers	peptic ulcer diagram
+ch17-gastric-cancer	stomach cancer
+ch17-dumping-syndrome	stomach anatomy diagram
+ch17-pyloric-stenosis-congenital-acquired	pyloric stenosis
+ch17-cholelithiasis-choledocholithiasis-cholangitis	gallstones gallbladder diagram
+ch17-jaundice-physiologic-newborn-post-hepatic-obstru	jaundice bilirubin metabolism diagram
+ch17-viral-toxic-hepatitis	hepatitis viruses liver diagram
+ch17-cirrhosis-portal-hypertension	cirrhosis liver diagram
+ch17-hepatocellular-carcinoma-liver-cancer	hepatocellular carcinoma
+ch17-acute-pancreatitis	pancreatitis diagram
+ch17-pancreatic-cancer	pancreatic cancer
+ch17-celiac-disease	celiac disease villous atrophy
+ch17-crohn-disease	Crohn's disease colon diagram
+ch17-ulcerative-colitis	ulcerative colitis colonoscopy
+ch17-irritable-bowel-syndrome-ibs	large intestine colon anatomy diagram
+ch17-appendicitis	appendicitis diagram
+ch17-diverticular-disease-diverticulosis-diverticulit	diverticulosis diverticulitis diagram
+ch17-colorectal-cancer	colorectal cancer
+ch17-intestinal-obstruction-mechanical-paralytic-ileu	bowel obstruction x-ray
+ch17-peritonitis	peritoneum diagram
+ch17-diarrhea	oral rehydration
+ch17-constipation	constipation
+ch17-dysphagia	swallowing deglutition diagram
+ch17-anorexia-vomiting-bulimia	vomiting reflex diagram
+ch17-malnutrition	kwashiorkor marasmus
+ch19-peyronie-disease-balanitis	male reproductive system diagram
+ch19-cryptorchidism	cryptorchidism undescended testis diagram
+ch19-hydrocele-varicocele-testicular-torsion	testicle hydrocele varicocele diagram
+ch19-prostatitis-acute-chronic-bacterial	prostate gland diagram
+ch19-benign-prostatic-hyperplasia-bph	benign prostatic hyperplasia diagram
+ch19-prostate-cancer	prostate cancer diagram
+ch19-testicular-cancer	testicular cancer
+ch19-uterine-prolapse-cystocele-rectocele	pelvic organ prolapse diagram
+ch19-dysmenorrhea-metrorrhagia-premenstrual-syndrome	menstrual cycle hormones diagram
+ch19-endometriosis	endometriosis diagram
+ch19-pelvic-inflammatory-disease-pid	female reproductive system diagram
+ch19-vaginal-candidiasis	vulvovaginal candidiasis
+ch19-ovarian-cysts-polycystic-ovarian-syndrome-pcos	polycystic ovary diagram
+ch19-uterine-leiomyomas-fibroids-fibrocystic-breast-d	uterine fibroids leiomyoma diagram
+ch19-breast-cancer	breast cancer mammogram
+ch19-cervical-cancer-carcinoma-in-situ	cervical cancer Pap smear
+ch19-endometrial-cancer	endometrial cancer
+ch19-ovarian-cancer	ovarian cancer
+ch19-chlamydia-chlamydia-trachomatis	Chlamydia trachomatis
+ch19-gonorrhea-neisseria-gonorrhoeae	Neisseria gonorrhoeae gram stain
+ch19-syphilis-treponema-pallidum	syphilis chancre
+ch19-genital-herpes-hsv-2-hsv-1-genital-warts-hpv	genital herpes
+ch19-trichomoniasis-trichomonas-vaginalis	Trichomonas vaginalis
+ch19-infertility	spermatozoon ovum fertilization diagram
+ch18-cystitis-urethritis	urinary bladder urethra anatomy diagram
+ch18-pyelonephritis-acute-chronic	pyelonephritis kidney
+ch18-acute-post-streptococcal-glomerulonephritis-psgn	glomerulonephritis glomerulus diagram
+ch18-nephrotic-syndrome	nephrotic syndrome podocyte diagram
+ch18-urolithiasis-kidney-stones-calculi	kidney stones diagram
+ch18-hydronephrosis	hydronephrosis
+ch18-renal-cell-carcinoma	renal cell carcinoma
+ch18-bladder-cancer	bladder cancer
+ch18-nephrosclerosis	kidney anatomy diagram
+ch18-adult-polycystic-kidney-disease	polycystic kidney disease
+ch18-wilms-tumor-nephroblastoma	Wilms tumor
+ch18-acute-renal-failure-arf-aki	nephron diagram
+ch18-chronic-renal-failure-crf-uremia	chronic kidney disease stages diagram
+ch18-urinary-incontinence-retention	micturition reflex diagram
+ch21-marfan-syndrome-familial-hypercholesterolemia	Marfan syndrome
+ch21-phenylketonuria-pku-tay-sachs-disease	phenylketonuria metabolic pathway diagram
+ch21-fragile-x-syndrome	fragile X syndrome
+ch21-down-syndrome-trisomy-21	Down syndrome karyotype
+ch21-turner-syndrome-xo-klinefelter-syndrome-xxy	Turner syndrome Klinefelter karyotype
+ch21-torch-congenital-infections-teratogenic-syndrome	fetal alcohol syndrome
+ch20-cancer-cachexia-paraneoplastic-syndromes	cachexia
+ch20-skin-cancer-basal-cell-carcinoma-malignant-melan	skin cancer types melanoma basal cell squamous
+ch20-ovarian-cancer	ovarian cancer
+ch20-brain-tumors-benign-malignant-primary-cns	brain tumor MRI
+ch20-cancer-neoplasia-overview	cancer metastasis diagram

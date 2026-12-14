@@ -527,3 +527,13 @@ code { font-size: 0.92em; }
 .chip.map { background: var(--green); }
 
 .chip.qreview { background: #7a4fb5; }
+
+/* ==== credited images ==== */
+.q-fig, .cm-fig, .gfig { margin: 10px 0 0; }
+.q-fig { max-width: 440px; }
+.q-fig img { display: block; max-width: 100%; height: auto; max-height: 300px; width: auto; border: 1px solid var(--line, #d7dfe3); border-radius: 8px; background: #fff; }
+.q-fig figcaption { font-size: 12px; line-height: 1.4; color: #4a5a63; margin-top: 4px; }
+.q-fig figcaption a, .cm-fig figcaption a { color: var(--teal-deep, #1b6e7a); }
+.site-footer .footer-credits { font-size: 13px; }
+.site-footer .footer-credits a { color: inherit; text-decoration: underline; }
+/* ==== end credited images ==== */

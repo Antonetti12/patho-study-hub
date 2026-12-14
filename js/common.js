@@ -73,3 +73,15 @@
     apply();
   }
 })();
+
+/* image-credits footer link */
+(function () {
+  var cs = document.currentScript, root = "";
+  if (cs && cs.src) root = cs.src.replace(/js\/common\.js.*$/, "");
+  var inner = document.querySelector(".site-footer .footer-inner");
+  if (!inner || inner.querySelector(".footer-credits")) return;
+  var d = document.createElement("div");
+  d.className = "footer-credits";
+  d.innerHTML = '<a href="' + root + 'credits/index.html">Image credits</a>';
+  inner.appendChild(d);
+})();

@@ -11,7 +11,7 @@ Questions without an answer or a rationale are left out; duplicates are removed.
 
 Re-run:  python3 build_quiz_reviews.py   (idempotent; needs pools.py output pool.json)
 """
-import json, re, html
+import json, re, html, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -42,11 +42,18 @@ def quizzes():
 def load_pool():
     return json.loads((HERE / "pool.json").read_text())
 
+sys.path.insert(0, str(HERE.parent / "images"))
+import figure as FIG
+_CR = FIG.load()
+QIMG = {ref: _CR["images"][iid] for ref, iid in _CR.get("questions", {}).get("pool", {}).items() if not _CR["images"][iid].get("sensitive")}
+
 def slim(q):
     d = dict(id=q["ref"], ch=q["chapter"], p=q["prompt"], o=q["options"], k=q["kind"],
              c=q["correct"] or [], r=q["rationale"], off=bool(q.get("official")))
     if q["kind"] == "short_answer":
         d["kw"] = q.get("keywords") or []
+    im = QIMG.get(q["ref"])
+    if im: d["im"] = FIG.compact(im)   # rationale image (credited), shown only in post-Submit feedback
     return d
 
 # ---------------- page shell ----------------
@@ -356,6 +363,24 @@ JS = r'''(function () {
     results.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
+  function rationaleFigure(im) {
+    var fig = document.createElement("figure");
+    fig.className = "q-fig";
+    var img = document.createElement("img");
+    img.src = "../" + im.f; img.alt = im.t; img.loading = "lazy"; img.width = im.w; img.height = im.h;
+    fig.appendChild(img);
+    var cap = document.createElement("figcaption");
+    function link(text, href) { var a = document.createElement("a"); a.href = href; a.target = "_blank"; a.rel = "noopener"; a.textContent = text; return a; }
+    cap.appendChild(document.createTextNode("Image: \u201c" + im.t + "\u201d by " + im.a + ", "));
+    cap.appendChild(link(im.l, im.lu));
+    cap.appendChild(document.createTextNode(", via "));
+    cap.appendChild(link("Wikimedia Commons", im.s));
+    cap.appendChild(document.createTextNode(". " + im.m + " "));
+    cap.appendChild(link("All image credits", "../credits/index.html"));
+    fig.appendChild(cap);
+    return fig;
+  }
+
   function feedback(ok, yours, correctText, q) {
     var fb = el("div", "q-feedback " + (ok ? "ok" : "bad"));
     fb.appendChild(el("div", null, ok ? "Correct" : "Incorrect"));
@@ -367,6 +392,7 @@ JS = r'''(function () {
       why.appendChild(document.createTextNode(q.r));
       fb.appendChild(why);
     }
+    if (q.im) fb.appendChild(rationaleFigure(q.im));
     return fb;
   }
 
