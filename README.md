@@ -1,5 +1,7 @@
 # Pathophysiology Study Hub
 
+**Live site:** https://antonetti12.github.io/patho-study-hub/
+
 A self-hosted static site (HTML, CSS, and JavaScript only). No build step.
 
 ## Run locally
